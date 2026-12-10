@@ -1,6 +1,6 @@
-﻿# DevOps Operations Handbook
+# DevOps Operations Handbook
 
-**Версия: 1.**
+**Версия: 2.**
 
 ## Как публикуется документация
 
